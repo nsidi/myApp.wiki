@@ -8,7 +8,7 @@
 <li>2. You can view the next page or the previous by clicking on the page corners at the bottom</li>
 </ol>
 <br>
-<h2>Instructions: How to set up your own interactive storybook/h2>
+<h2>Instructions: How to set up your own interactive storybook</h2>
 For the purpose of this document, I will only cover the basic of how to get started on setting up a page in the storybook. 
 <ol>
 <li>1. Here is the beginning of the code for the cover page of the book. As you can see, I am referencing CreateJS, ZimJS, and the Physics files: Box2D and Physics. I then set up the asset path for the file (i.e. that makes it easier to load all the assets for the file).</li>
